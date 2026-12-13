@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Please cite the original published study when using this research demonstration."
+title: "Explainable machine learning for electric vehicle EPA range prediction: compact feature design, ablation analysis, and out-of-group validation"
+authors:
+  - family-names: Younas
+    given-names: Muhammad Zeeshan
+preferred-citation:
+  type: article
+  title: "Explainable machine learning for electric vehicle EPA range prediction: compact feature design, ablation analysis, and out-of-group validation"
+  authors:
+    - family-names: Younas
+      given-names: Muhammad Zeeshan
+  journal: "International Journal of Data Science and Analytics"
+  volume: 22
+  year: 2026
+  doi: 10.1007/s41060-026-01216-4
+  notes: "Article 229"
