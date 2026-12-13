@@ -86,6 +86,8 @@ Open `index.html` locally or use the GitHub Pages simulation link.
 
 ## Cite this article
 
-Younas, M.Z. Explainable machine learning for electric vehicle EPA range prediction: compact feature design, ablation analysis, and out-of-group validation. *Int J Data Sci Anal* **22**, 229 (2026). [https://doi.org/10.1007/s41060-026-01216-4](https://doi.org/10.1007/s41060-026-01216-4)
+Younas, M.Z. Explainable machine learning for electric vehicle EPA range prediction: compact feature design, ablation analysis, and out-of-group validation. *Int J Data Sci Anal* **22**, 229 (2026).
+
+**Paper link (DOI):** [https://doi.org/10.1007/s41060-026-01216-4](https://doi.org/10.1007/s41060-026-01216-4)
 
 The original article is open access under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). This dashboard adapts selected published aggregate results into interactive visualizations.
