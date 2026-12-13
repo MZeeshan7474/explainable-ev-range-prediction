@@ -2,6 +2,8 @@
 
 [![Publication](https://img.shields.io/badge/Springer%20Nature-Published%20Research-176b87)](https://doi.org/10.1007/s41060-026-01216-4) ![HTML](https://img.shields.io/badge/HTML-Interactive%20Demonstration-087F8C) ![XAI](https://img.shields.io/badge/Machine%20Learning-Explainable%20AI-5965ae)
 
+[![CC BY 4.0](https://img.shields.io/badge/Article-CC%20BY%204.0-green)](https://creativecommons.org/licenses/by/4.0/)
+
 ## Research overview
 
 This interactive research demonstration accompanies the published study in *International Journal of Data Science and Analytics*. It explores specification-based EV EPA range prediction, compact feature selection, explainability, and transferability across unseen vehicle groups through the study's published findings.
@@ -89,5 +91,3 @@ Open `index.html` locally or use the GitHub Pages simulation link.
 Younas, M.Z. Explainable machine learning for electric vehicle EPA range prediction: compact feature design, ablation analysis, and out-of-group validation. *Int J Data Sci Anal* **22**, 229 (2026).
 
 **Paper link (DOI):** [https://doi.org/10.1007/s41060-026-01216-4](https://doi.org/10.1007/s41060-026-01216-4)
-
-The original article is open access under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). This dashboard adapts selected published aggregate results into interactive visualizations.
