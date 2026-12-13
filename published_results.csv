@@ -1,0 +1,30 @@
+experiment,configuration,metric,value,unit,source
+minimal_feature_ladder,1 feature,CV RMSE,47.2,km,Figure 4a (approx.)
+minimal_feature_ladder,2 features,CV RMSE,46.4,km,Figure 4a (approx.)
+minimal_feature_ladder,3 features,CV RMSE,45.2,km,Figure 4a (approx.)
+minimal_feature_ladder,4 features,CV RMSE,41.2,km,Figure 4a (approx.)
+minimal_feature_ladder,5 features,CV RMSE,41.9,km,Figure 4a (approx.)
+minimal_feature_ladder,1 feature,Test RMSE,22.1,km,Figure 4b (approx.)
+minimal_feature_ladder,2 features,Test RMSE,26.7,km,Figure 4b (approx.)
+minimal_feature_ladder,3 features,Test RMSE,23.5,km,Figure 4b (approx.)
+minimal_feature_ladder,4 features,Test RMSE,17.2,km,Figure 4b (approx.)
+minimal_feature_ladder,5 features,Test RMSE,18.4,km,Figure 4b (approx.)
+benchmark,Extra Trees top5_numeric,Test RMSE,18.43,km,Table 4
+benchmark,Extra Trees top5_numeric,Test MAE,13.68,km,Table 4
+benchmark,Extra Trees top5_numeric,Test R2,0.978,dimensionless,Table 4
+benchmark,top7_numeric,Test RMSE,19.07,km,Table 4
+benchmark,no_battery_top5,Test RMSE,27.32,km,Table 4
+ablation,Battery capacity,Delta test RMSE,6.7,km,Figure 8 (approx.)
+ablation,Number of cells,Delta test RMSE,3.6,km,Figure 8 (approx.)
+ablation,Top speed,Delta test RMSE,2.4,km,Figure 8 (approx.)
+ablation,Curb weight,Delta test RMSE,1.0,km,Figure 8 (approx.)
+ablation,Width,Delta test RMSE,0.4,km,Figure 8 (approx.)
+group_holdout,Body style,Mean RMSE,54,km,Figure 9 (approx.)
+group_holdout,Brand,Mean RMSE,61,km,Figure 9 (approx.)
+group_holdout,Market,Mean RMSE,77,km,Figure 9 (approx.)
+partial_dependence,Battery capacity,Low-end average prediction,225,km,Figure 7a (approx.)
+partial_dependence,Battery capacity,High-end average prediction,450,km,Figure 7a (approx.)
+partial_dependence,Top speed,Low-end average prediction,322,km,Figure 7b (approx.)
+partial_dependence,Top speed,High-end average prediction,387,km,Figure 7b (approx.)
+partial_dependence,Number of cells,Low-end average prediction,345,km,Figure 7c (approx.)
+partial_dependence,Number of cells,High-end average prediction,393,km,Figure 7c (approx.)
